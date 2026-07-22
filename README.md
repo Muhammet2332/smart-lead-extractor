@@ -72,26 +72,6 @@ smart-lead-extractor/
 └── README.md
 ```
 
-## Demo video script (1-2 minutes)
-
-1. **(0:00-0:10)** Open `input/raw_texts.txt` - point out 2-3 obfuscated
-   contacts: `(2I2) 5S5-0I98`, `mike.contractor [at] gmail [dot] com`,
-   a phone number spelled out in words.
-2. **(0:10-0:30)** Run `python main.py` - the terminal walks through each
-   stage with a short pause after every one: listings parsed, contacts
-   extracted, duplicates removed, `4 Valid / 2 Needs review` after
-   validation.
-3. **(0:30-0:55)** Watch the push log - each lead lands in Google Sheets
-   and triggers a Telegram notification, one at a time (thanks to the
-   built-in 1-second delay).
-4. **(0:55-1:15)** Show the final table: Phone / Email / Address / Region /
-   Category / Status columns - point out that flagged rows are marked
-   "Needs review" instead of silently being added as valid data.
-5. **(1:15-1:30)** Run `python main.py --region "Austin"` - show the
-   filter instantly narrowing down the results.
-6. **(1:30-1:45)** Closing line: "A fully automated pipeline from raw,
-   messy text to a clean, ready-to-use CRM sheet - no manual steps."
-
 ## Possible extensions for a real client project
 
 - Connect directly to a data source (scraping a marketplace/website via

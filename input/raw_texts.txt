@@ -1,0 +1,36 @@
+### Listing 1 (New York, Home Services) ###
+Full home renovation and remodeling services. Call now: (2I2) 5S5-0I98
+Email: mike.contractor [at] gmail [dot] com
+Location: 123 Main Street, New York, NY
+
+### Listing 2 (Los Angeles, Real Estate) ###
+2-bedroom condo for sale, prime downtown location.
+Phone: +1-323-555*01*47, best time to call is after 6pm
+Email: listings.la(at)realty.com
+Property address: 456 Sunset Boulevard, Los Angeles, CA
+
+### Listing 3 (Chicago, Automotive) ###
+Selling my car, great condition, low mileage, one owner.
+Contact: three one two five five five zero one seven three
+Email: auto.chi[at]yahoo[dot]com
+Location: 789 Oak Avenue, Chicago, IL
+
+### Listing 4 (broken phone, no email - data hygiene demo) ###
+Looking for a math tutor for my daughter, after school hours.
+Phone: 1-800-123-456-99 (old number, might be a typo)
+
+### Listing 5 (New York, duplicate contact) ###
+Office and home cleaning services, same day availability.
+(212) 555-0198 - same number as Listing 1 (duplicate check)
+City: New York, NY, 321 Broadway
+
+### Listing 6 (Austin, Real Estate) ###
+House with backyard available for rent, short or long term.
++1.512.555.0134
+Email: realty.austin[at]mail[dot]com
+Location: 22 Congress Avenue, Austin, TX
+
+### Listing 7 (junk contact - invalid area code demo) ###
+Selling leftover building materials after a renovation, pickup only.
+Call +1-099-123-4567 (looks like a phone number, but the area code is invalid)
+City: Miami, FL

@@ -1,0 +1,8 @@
+# Основной парсинг работает без внешних зависимостей (только стандартная
+# библиотека Python: re, argparse). Ниже — опциональные пакеты для
+# продакшен-режима реальных интеграций.
+
+phonenumbers>=8.13     # точная валидация телефонов (Google libphonenumber)
+gspread>=6.0           # интеграция с Google Sheets API
+google-auth>=2.0       # авторизация service account для Google Sheets
+requests>=2.31         # отправка сообщений через Telegram Bot API
